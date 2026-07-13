@@ -1,0 +1,9 @@
+node_modules
+.next
+.npm-cache
+.env
+.env.local
+.data
+coverage
+*.log
+*.tsbuildinfo

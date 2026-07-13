@@ -1,0 +1,29 @@
+{
+  "name": "gmail-sweep",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "node scripts/migrate.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "pg": "8.16.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/pg": "8.15.2",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.8.3"
+  },
+  "overrides": {
+    "postcss": "8.5.17"
+  }
+}
